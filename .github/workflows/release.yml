@@ -49,8 +49,6 @@
       - 'uses': 'JorisJonkers-dev/github-workflows/actions/setup-java-gradle@v1'
         'with':
           'java-version': '21'
-          'packages-proxy-token': '${{ secrets.PACKAGES_PROXY_TOKEN }}'
-          'require-package-proxy': true
       - 'name': 'Publish to GitHub Packages'
         'run': |
           artifact_version="${TAG_NAME#v}"

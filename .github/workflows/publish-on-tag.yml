@@ -18,8 +18,6 @@
       - 'uses': 'JorisJonkers-dev/github-workflows/actions/setup-java-gradle@v1'
         'with':
           'java-version': '21'
-          'packages-proxy-token': '${{ secrets.PACKAGES_PROXY_TOKEN }}'
-          'require-package-proxy': true
       - 'run': './gradlew publish --no-daemon --no-parallel --max-workers=1'
         'env':
           'GITHUB_ACTOR': '${{ github.actor }}'

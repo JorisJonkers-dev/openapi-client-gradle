@@ -37,10 +37,8 @@
       'gradle-args': '--no-daemon --stacktrace'
       'lint-gradle-args': 'detektMain detektTest ktlintCheck validatePlugins verifyPublishingCoordinates'
       'test-gradle-args': 'test jacocoTestCoverageVerification'
-      'require-package-proxy': true
     'secrets':
       'packages-token': '${{ secrets.GITHUB_TOKEN }}'
-      'PACKAGES_PROXY_TOKEN': '${{ secrets.PACKAGES_PROXY_TOKEN }}'
 
   'pipeline-complete':
     'name': 'Pipeline Complete'
