@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.3.4](https://github.com/JorisJonkers-dev/openapi-client-gradle/compare/v0.3.3...v0.3.4) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.fasterxml.jackson.core:jackson-databind to v2.21.7 [security] ([#30](https://github.com/JorisJonkers-dev/openapi-client-gradle/issues/30)) ([a7ba51a](https://github.com/JorisJonkers-dev/openapi-client-gradle/commit/a7ba51a572ca986de6e3476ec0e6335b254fdb86))
+* **deps:** update dependency org.jetbrains.kotlin:kotlin-gradle-plugin to v2.4.20 [security] ([#31](https://github.com/JorisJonkers-dev/openapi-client-gradle/issues/31)) ([86f3f34](https://github.com/JorisJonkers-dev/openapi-client-gradle/commit/86f3f347d0b4de3b9348b9959e528235a31de762))
+* **deps:** update dependency org.jetbrains.kotlin:kotlin-gradle-plugin to v2.5.0 ([#34](https://github.com/JorisJonkers-dev/openapi-client-gradle/issues/34)) ([7271278](https://github.com/JorisJonkers-dev/openapi-client-gradle/commit/727127830828551478c6c6ff6be1c1038cd150f8))
+
 ## [0.3.3](https://github.com/JorisJonkers-dev/openapi-client-gradle/compare/v0.3.2...v0.3.3) (2026-11-12)
 
 
