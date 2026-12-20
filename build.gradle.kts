@@ -49,10 +49,10 @@ gradlePlugin {
 }
 
 dependencies {
-    implementation("org.openapitools:openapi-generator-gradle-plugin:7.22.0")
+    implementation("org.openapitools:openapi-generator-gradle-plugin:7.28.0")
     implementation("org.jetbrains.kotlin:kotlin-gradle-plugin:2.5.0")
-    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.0")
-    implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.23.0")
+    implementation("com.fasterxml.jackson.core:jackson-databind:2.23.1")
+    implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:2.23.1")
 
     testImplementation(gradleTestKit())
     testImplementation(kotlin("test-junit5"))
