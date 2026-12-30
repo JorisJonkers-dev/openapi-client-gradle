@@ -181,4 +181,16 @@ private fun org.gradle.api.Project.registerNormalizeTask(
             configuredSpecs = extension.specs
         }.get()
 
-internal fun String.toKotlinString(): String = "\"${replace("\\", "\\\\").replace("\"", "\\\"").replace("\n", "\\n")}\""
+internal fun String.toKotlinString(): String =
+    buildString {
+        append('"')
+        for (ch in this@toKotlinString) {
+            when (ch) {
+                '\\' -> append("""\\""")
+                '"' -> append("""\"""")
+                '\n' -> append("""\n""")
+                else -> append(ch)
+            }
+        }
+        append('"')
+    }
